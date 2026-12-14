@@ -19,7 +19,7 @@
     "node": ">=20.10"
   },
   "scripts": {
-    "test": "node --test js/test/",
+    "test": "node --test js/test/*.test.js",
     "lint": "eslint ."
   },
   "keywords": [
