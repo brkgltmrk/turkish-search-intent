@@ -1,0 +1,21 @@
+{
+  "action": ["aksiyon", "action"],
+  "adventure": ["macera", "adventure"],
+  "animation": ["animasyon", "çizgi film", "animation", "cartoon"],
+  "anime": ["anime"],
+  "comedy": ["komedi", "komik", "comedy"],
+  "crime": ["suç", "polisiye", "crime"],
+  "documentary": ["belgesel", "documentary"],
+  "drama": ["dram", "drama"],
+  "family": ["aile", "çocuk", "family", "kids"],
+  "fantasy": ["fantastik", "fantezi", "fantasy"],
+  "history": ["tarih", "tarihi", "tarihsel", "history"],
+  "horror": ["korku", "horror"],
+  "music": ["müzik", "müzikal", "music", "musical"],
+  "mystery": ["gizem", "gizemli", "mystery"],
+  "romance": ["romantik", "romantizm", "aşk", "romance"],
+  "science-fiction": ["bilim kurgu", "bilimkurgu", "sci fi", "scifi", "science fiction"],
+  "thriller": ["gerilim", "thriller"],
+  "war": ["savaş", "war"],
+  "western": ["western", "kovboy"]
+}

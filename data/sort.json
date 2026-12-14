@@ -1,0 +1,5 @@
+{
+  "rating": ["en iyi", "iyi", "en iyi puanlı", "en yüksek puanlı", "yüksek puanlı", "best", "top rated"],
+  "popular": ["popüler", "en popüler", "en çok izlenen", "çok izlenen", "trend", "trendler", "gündemdeki", "popular", "trending"],
+  "newest": ["yeni", "en yeni", "yeni çıkan", "son çıkan", "en son", "güncel", "new", "latest"]
+}

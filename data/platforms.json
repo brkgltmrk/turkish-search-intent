@@ -1,0 +1,13 @@
+{
+  "netflix": ["netflix"],
+  "prime-video": ["amazon", "amazon prime", "amazon prime video", "prime", "prime video"],
+  "disney-plus": ["disney", "disney plus"],
+  "hbo-max": ["hbo", "hbo max"],
+  "apple-tv-plus": ["apple tv", "apple tv plus"],
+  "mubi": ["mubi"],
+  "exxen": ["exxen"],
+  "gain": ["gain"],
+  "tabii": ["tabii"],
+  "tod": ["tod"],
+  "youtube": ["youtube"]
+}
