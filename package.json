@@ -1,0 +1,46 @@
+{
+  "name": "turkish-search-intent",
+  "version": "0.1.0",
+  "description": "Turns free-text Turkish searches like \"netflix korku filmleri\" into a structured intent {platform, genre, type, sort}. JavaScript port of the PHP package.",
+  "type": "module",
+  "main": "./js/src/index.js",
+  "exports": {
+    ".": "./js/src/index.js",
+    "./core": "./js/src/core.js",
+    "./data/*": "./data/*"
+  },
+  "files": [
+    "js/src",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.10"
+  },
+  "scripts": {
+    "test": "node --test js/test/",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "turkish",
+    "search",
+    "intent",
+    "query-parser",
+    "nlp",
+    "streaming"
+  ],
+  "author": "Burak Gültomruk (https://github.com/brkgltmrk)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brkgltmrk/turkish-search-intent.git"
+  },
+  "bugs": "https://github.com/brkgltmrk/turkish-search-intent/issues",
+  "homepage": "https://github.com/brkgltmrk/turkish-search-intent#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0"
+  }
+}
